@@ -1319,7 +1319,7 @@ elif page == "Risk Prediction":
 
 elif page == "About Project":
 
-    st.title("ℹAbout MindScope")
+    st.title("About MindScope")
 
     st.subheader("Project Overview")
 
