@@ -4,7 +4,7 @@ MindScope is a machine learning-based application that explores mental health ri
 
 The project combines Exploratory Data Analysis (EDA), machine learning model comparison, feature importance analysis, and an interactive Streamlit application.
 
-**Live Application : ** https://mindscope-mental-risk.streamlit.app
+**Live Application :** https://mindscope-mental-risk.streamlit.app
 
 > **Disclaimer:** MindScope is an educational and experimental machine learning project. Its predictions are not medical diagnoses, clinical assessments, or substitutes for professional mental health support.
 
